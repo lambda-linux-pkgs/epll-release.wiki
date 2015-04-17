@@ -6,4 +6,3 @@ EPLL is a _layered repository_ on top of `amzn*.repo` repositories. Here we trac
 | pango | 1.34.1 |
 | perl-namespace-autoclean | 0.19 |
 | perl-Class-XSAccessor | 1.19 |
-| python-decoratortools | 1.7 |
